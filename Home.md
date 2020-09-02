@@ -82,3 +82,5 @@ Release2.LifestyleRiskFactorsR2.AlcoholConsumptionSummaryItemR2.OverallStatus
 Release2.LifestyleRiskFactorsR2.AlcoholConsumptionSummaryItemR2.OverallDescription
 Release2.LifestyleRiskFactorsR2.AlcoholConsumptionSummaryItemR2.OverallQuitDate
 Release2.LifestyleRiskFactorsR2.AlcoholConsumptionSummaryItemR2.LastUpdated
++
+Attachments
