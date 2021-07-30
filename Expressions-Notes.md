@@ -29,6 +29,7 @@ Notes on requirements for forms population expressions commonly needed:
 | Primary Language | interRAI | |
 | Patient residential address postcode | interRAI | %LaunchPatient.address.where().first().postalCode |
 | Patient residential address lines | MBS715 | %LaunchPatient.address.where().first().line.join(' ') |
+| Patient residential address full | | %LaunchPatient.address.select(line.join(' ') + ', ' + city + ', ' + state + ' ' + postalCode) |
 | last Smoking status | interRAI, MBS715 | Observation?code=72166-2&_count=1&_sort=-date&patient={{%LaunchPatient.id}} (aubase) |
 | last Smoking quit date | MBS715 | Observation?code=160625004&_count=1&_sort=-date&patient={{%LaunchPatient.id}} (primary care) |
 | last Smoking started date | MBS715 | |
