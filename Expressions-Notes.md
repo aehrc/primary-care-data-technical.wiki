@@ -29,16 +29,16 @@ Notes on requirements for forms population expressions commonly needed:
 | Primary Language | interRAI | |
 | Patient residential address postcode | interRAI | |
 | Patient residential address lines | MBS715 | |
-| Smoking status | interRAI, MBS715 | |
-| Smoking quit date | MBS715 | |
-| Smoking started date | MBS715 | |
-| Smoking rate of use | MBS715 |
-| Height | interRAI, MBS715 | |
-| Weight | interRAI, MBS715 | |
-| Waist circumference | MBS715 | |
-| Blood pressure value | MBS715 | |
-| Body Mass Index | MBS715 | |
-| Heart rate and rhythm | MBS715 | | 
+| last Smoking status | interRAI, MBS715 | Observation?code=72166-2&_count=1&_sort=-date&patient={{%LaunchPatient.id}} |
+| last Smoking quit date | MBS715 | |
+| last Smoking started date | MBS715 | |
+| last Smoking rate of use | MBS715 |
+| last Height | interRAI, MBS715 | Observation?code=8302-2&_count=1&_sort=-date&patient={{%LaunchPatient.id}} (core)|
+| last Weight | interRAI, MBS715 | Observation?code=29463-7&_count=1&_sort=-date&patient={{%LaunchPatient.id}} (core)|
+| last Waist circumference  | MBS715 | Observation?code=8280-0&_count=1&_sort=-date&patient={{%LaunchPatient.id}} (core) |
+| last Blood pressure value | MBS715 | /Observation?code= (core)|
+| last Body Mass Index | MBS715 | /Observation?code= (core)|
+| last Heart rate valye| MBS715 | Observation?code=8867-4&_count=1&_sort=-date&patient={{%LaunchPatient.id}} | 
 | Absolute cardiovascular risk calculaion | MBS715 ||
 | Current Medications | interRAI, MBS715 | |
 | Current Diagnoses | interRAI, MBS715 | |
